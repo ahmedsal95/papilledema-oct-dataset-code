@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or the associated dataset, please cite the paper and the dataset record."
+title: "Preprocessing code for the papilledema OCT dataset"
+type: software
+authors:
+  - family-names: Salaheldin
+    given-names: Ahmed M.
+  - family-names: Abdel Wahed
+    given-names: Manal
+  - family-names: Talaat
+    given-names: Manar
+  - family-names: Saleh
+    given-names: Neven
+license: MIT
+url: "https://figshare.com/articles/dataset/OCT_images_for_Papilledema_Detection_and_Grading/31136554"
